@@ -7,7 +7,9 @@ document.addEventListener("DOMContentLoaded", () => {
   function escapeHtml(value) {
     const element = document.createElement("span");
     element.textContent = value;
-    return element.innerHTML;
+    return element.innerHTML
+      .replaceAll('"', "&quot;")
+      .replaceAll("'", "&#39;");
   }
 
   // Function to fetch activities from API

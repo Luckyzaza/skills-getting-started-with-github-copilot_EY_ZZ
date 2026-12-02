@@ -117,6 +117,11 @@ section h3 {
   background-color: #e53935;
 }
 
+.delete-participant:focus-visible {
+  outline: 3px solid #1a237e;
+  outline-offset: 2px;
+}
+
 .no-participants {
   color: #777;
   font-style: italic;
